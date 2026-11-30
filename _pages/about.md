@@ -43,7 +43,7 @@ My research focuses on **safety-critical scenario generation for autonomous syst
 
 # 📝 Publications
 
-- **ProDream: Proactive Threat Dreaming with a Latent World Model for Robust Autonomous Driving**&nbsp;
+- **ProDream: Proactive Threat Dreaming with a Latent World Model for Robust Autonomous Driving**&nbsp;\[[pdf](https://www.sciencedirect.com/science/article/pii/S0031320326022399)\]
 
   Qiang Fu, **Jiangfan Liu**, Shaofeng Chen, Zexuan Cui, Tianyuan Zhang, Zonglei Jing, Yaoyuan Zhang, Miao Wang, Jiakai Wang, Yuqing Ma, Aishan Liu✉︎, Xianglong Liu.
 
@@ -61,13 +61,13 @@ My research focuses on **safety-critical scenario generation for autonomous syst
 
   IJCAI 2026 Workshop on AIGC Safety (DDL 2.0), 2026. <font color=red>Best Student Paper Award</font>
 
-- **ThreatVerse: A Closed-Loop World Model Simulator for Autonomous Driving Safety Evaluation**&nbsp;
+- **ThreatVerse: A Closed-Loop World Model Simulator for Autonomous Driving Safety Evaluation**&nbsp;\[[pdf](https://dl.acm.org/doi/epdf/10.1145/3767308.3839024)\]
 
   **Jiangfan Liu**, Zexuan Cui, Tianyuan Zhang, Zonglei Jing, Yaoyuan Zhang, Jiakai Wang, Jinyang Guo, Yuqing Ma, Lu Sheng, Aishan Liu, Xianglong Liu✉︎
 
   ACM Multimedia (ACM MM), 2026.
 
-- **SafeGen: Goal-Conditioned Video Diffusion of Safety-Critical Scenarios for VLM-Based Autonomous Driving**&nbsp;
+- **SafeGen: Goal-Conditioned Video Diffusion of Safety-Critical Scenarios for VLM-Based Autonomous Driving**&nbsp;\[[pdf](https://dl.acm.org/doi/epdf/10.1145/3767308.3836153)\]
 
   **Jiangfan Liu**, Zexuan Cui, Tianyuan Zhang, Zonglei Jing, Zonghao Ying, Yaoyuan Zhang, Jiakai Wang, Xiaoqi Jiang, Aishan Liu✉︎, Xianglong Liu
 
